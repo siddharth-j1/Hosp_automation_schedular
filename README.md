@@ -5,7 +5,7 @@
 [![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B.svg)](https://streamlit.io/)
 [![OR-Tools](https://img.shields.io/badge/Optimization-Google%20OR--Tools-orange.svg)](https://developers.google.com/optimization)
 
-An advanced AI-driven coordination engine designed to solve the NP-hard problem of **Operating Theatre (OT) scheduling**. This solution was developed for the **PRAVEGA x NPCI Innovation Hackathon** to replace manual heuristics with mathematical optimization and machine learning.
+An advanced AI-driven coordination engine designed to solve the NP-hard problem of **Operating Theatre (OT) scheduling**. This solution was developed to replace manual heuristics with mathematical optimization and machine learning.
 
 ##  The Problem
 Hospital scheduling is a "Silent Crisis." Re-optimizing a schedule in real-time when a surgery runs late or an emergency arrives is an **NP-Hard problem**. Manual methods lead to:
